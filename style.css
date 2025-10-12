@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+
+
+.left {
+    width: 25vw;
+    padding: 10px;
+
+}
+
+.right {
+    width: 75vw;
+    margin: 15px 0;
+    position:relative;
+}
+
+
+
+.home ul li {
+    display: flex;
+    gap: 15px;
+    width: 14px;
+    list-style: none;
+    padding-top: 20px;
+    font-weight: bold;
+
+}
+
+.heading {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    list-style: none;
+    padding-top: 14px;
+    /* padding: 23px 14px; */
+    font-weight: bold;
+    align-items: center;
+}
+
+.heading img {
+    width: 30px;
+}
+
+.library {
+    min-height: 80vh;
+    position: relative;
+}
+
+
+.footer {
+    display: flex;
+    font-size: 10px;
+    color: grey;
+    gap: 10px;
+    position: absolute;
+    bottom: 0;
+    padding: 10px 0;
+    margin-left: -10px;
+}
+
+.footer a {
+    color: grey;
+
+}
+
+.header>* {
+    padding: 10px;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(37, 35, 35);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+
+
+.spotifyplaylist {
+    padding: 16px;
+}
+
+.cardcontainer {
+    margin: 30px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    /* overflow-y: scroll; */
+    max-height: 65vh;
+}
+
+.card {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #121212;
+    position: relative;
+
+}
+
+.card:hover {
+    background-color: #252525;
+
+    .play {
+        opacity: 1;
+        transform: translateY(0);
+        opacity: 100%;
+    }
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.play {
+    position: absolute;
+    top: 157px;
+    right: 15px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition-property: transform, opacity;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+}
+
+
+.buttons >*{
+    margin: 3px 5px;
+}
+
+.signupbtn {
+    background-color: rgb(37, 35, 35);
+    color: rgb(118, 118, 118);
+    font-weight: bold;
+    border: none;
+    outline:none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.signupbtn:hover {
+    transform: scale(1.03);
+    color: white;
+
+}
+
+.loginbtn{
+    background-color: white;
+    border-radius: 25px;
+    color: black;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    width: 80px;
+}
+
+.loginbtn:hover{
+    background-color: rgb(226, 226, 226);
+    transform: scale(1.03);
+}
+
+
+
+.playbar{
+    position: absolute;
+    bottom: 0;
+    background-color: #1ed660;
+    width:90%;
+    padding: 12px;
+}
+
+.songbtn{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.songList ul{
+    padding: 10px 12px;
+}
+ .songList ul li{
+    list-style: none;
+ }
